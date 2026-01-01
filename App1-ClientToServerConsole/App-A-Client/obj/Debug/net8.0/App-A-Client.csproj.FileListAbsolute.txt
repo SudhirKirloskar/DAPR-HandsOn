@@ -7,6 +7,7 @@ D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\obj\D
 D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\obj\Debug\net8.0\App-A-Client.AssemblyInfoInputs.cache
 D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\obj\Debug\net8.0\App-A-Client.AssemblyInfo.cs
 D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\obj\Debug\net8.0\App-A-Client.csproj.CoreCompileInputs.cache
+D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\obj\Debug\net8.0\App-A-Client.sourcelink.json
 D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\obj\Debug\net8.0\App-A-Client.dll
 D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\obj\Debug\net8.0\refint\App-A-Client.dll
 D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\obj\Debug\net8.0\App-A-Client.pdb

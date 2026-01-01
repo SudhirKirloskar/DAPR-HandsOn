@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-A-Client\\App-A-Client.csproj": {}
+    "D:\\sudhir\\Projects\\dapr\\MyDaprApps\\App1-ClientToServerConsole\\App-A-Client\\App-A-Client.csproj": {}
   },
   "projects": {
-    "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-A-Client\\App-A-Client.csproj": {
+    "D:\\sudhir\\Projects\\dapr\\MyDaprApps\\App1-ClientToServerConsole\\App-A-Client\\App-A-Client.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-A-Client\\App-A-Client.csproj",
+        "projectUniqueName": "D:\\sudhir\\Projects\\dapr\\MyDaprApps\\App1-ClientToServerConsole\\App-A-Client\\App-A-Client.csproj",
         "projectName": "App-A-Client",
-        "projectPath": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-A-Client\\App-A-Client.csproj",
+        "projectPath": "D:\\sudhir\\Projects\\dapr\\MyDaprApps\\App1-ClientToServerConsole\\App-A-Client\\App-A-Client.csproj",
         "packagesPath": "C:\\Users\\Sudhi\\.nuget\\packages\\",
-        "outputPath": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-A-Client\\obj\\",
+        "outputPath": "D:\\sudhir\\Projects\\dapr\\MyDaprApps\\App1-ClientToServerConsole\\App-A-Client\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Sudhi\\AppData\\Roaming\\NuGet\\NuGet.Config",

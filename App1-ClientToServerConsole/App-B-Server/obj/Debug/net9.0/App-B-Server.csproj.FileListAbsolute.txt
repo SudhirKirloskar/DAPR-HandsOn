@@ -16,6 +16,7 @@ D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-B-Server\obj\D
 D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-B-Server\obj\Debug\net9.0\App-B-Server.csproj.CoreCompileInputs.cache
 D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-B-Server\obj\Debug\net9.0\App-B-Server.MvcApplicationPartsAssemblyInfo.cs
 D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-B-Server\obj\Debug\net9.0\App-B-Server.MvcApplicationPartsAssemblyInfo.cache
+D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-B-Server\obj\Debug\net9.0\App-B-Server.sourcelink.json
 D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-B-Server\obj\Debug\net9.0\rjimswa.dswa.cache.json
 D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-B-Server\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
 D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-B-Server\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json

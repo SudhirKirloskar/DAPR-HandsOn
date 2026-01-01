@@ -3,24 +3,12 @@
   "WorkspaceRootPath": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{084A6317-85CE-1A59-14A6-AE0AA880FF50}|App-B-Server\\App-B-Server.csproj|d:\\sudhir\\projects\\dapr\\mydaprapps\\app1-clienttoserverconsole\\app-b-server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{084A6317-85CE-1A59-14A6-AE0AA880FF50}|App-B-Server\\App-B-Server.csproj|solutionrelative:app-b-server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{084A6317-85CE-1A59-14A6-AE0AA880FF50}|App-B-Server\\App-B-Server.csproj|d:\\sudhir\\projects\\dapr\\mydaprapps\\app1-clienttoserverconsole\\app-b-server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{084A6317-85CE-1A59-14A6-AE0AA880FF50}|App-B-Server\\App-B-Server.csproj|solutionrelative:app-b-server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DCE130E9-2BDE-4969-866A-C87C891120DD}|App-A-Client\\App-A-Client.csproj|d:\\sudhir\\projects\\dapr\\mydaprapps\\app1-clienttoserverconsole\\app-a-client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DCE130E9-2BDE-4969-866A-C87C891120DD}|App-A-Client\\App-A-Client.csproj|solutionrelative:app-a-client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{084A6317-85CE-1A59-14A6-AE0AA880FF50}|App-B-Server\\App-B-Server.csproj|d:\\sudhir\\projects\\dapr\\mydaprapps\\app1-clienttoserverconsole\\app-b-server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{084A6317-85CE-1A59-14A6-AE0AA880FF50}|App-B-Server\\App-B-Server.csproj|solutionrelative:app-b-server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{084A6317-85CE-1A59-14A6-AE0AA880FF50}|App-B-Server\\App-B-Server.csproj|d:\\sudhir\\projects\\dapr\\mydaprapps\\app1-clienttoserverconsole\\app-b-server\\app-b-server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{084A6317-85CE-1A59-14A6-AE0AA880FF50}|App-B-Server\\App-B-Server.csproj|solutionrelative:app-b-server\\app-b-server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{DCE130E9-2BDE-4969-866A-C87C891120DD}|App-A-Client\\App-A-Client.csproj|d:\\sudhir\\projects\\dapr\\mydaprapps\\app1-clienttoserverconsole\\app-a-client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCE130E9-2BDE-4969-866A-C87C891120DD}|App-A-Client\\App-A-Client.csproj|solutionrelative:app-a-client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,71 +18,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-B-Server\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "App-B-Server\\Properties\\launchSettings.json",
-              "ToolTip": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-B-Server\\Properties\\launchSettings.json",
-              "RelativeToolTip": "App-B-Server\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-01-01T09:34:45.888Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-B-Server\\appsettings.json",
-              "RelativeDocumentMoniker": "App-B-Server\\appsettings.json",
-              "ToolTip": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-B-Server\\appsettings.json",
-              "RelativeToolTip": "App-B-Server\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-01-01T09:34:25.625Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-B-Server\\Program.cs",
-              "RelativeDocumentMoniker": "App-B-Server\\Program.cs",
-              "ToolTip": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-B-Server\\Program.cs",
-              "RelativeToolTip": "App-B-Server\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-01T09:18:13.358Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "App-B-Server",
-              "DocumentMoniker": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-B-Server\\App-B-Server.csproj",
-              "RelativeDocumentMoniker": "App-B-Server\\App-B-Server.csproj",
-              "ToolTip": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-B-Server\\App-B-Server.csproj",
-              "RelativeToolTip": "App-B-Server\\App-B-Server.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-01-01T09:17:18.608Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-A-Client\\Program.cs",
               "RelativeDocumentMoniker": "App-A-Client\\Program.cs",
               "ToolTip": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-A-Client\\Program.cs",
               "RelativeToolTip": "App-A-Client\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-01T09:15:35.533Z",
+              "WhenOpened": "2026-01-01T19:16:13.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-B-Server\\Program.cs",
+              "RelativeDocumentMoniker": "App-B-Server\\Program.cs",
+              "ToolTip": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-B-Server\\Program.cs",
+              "RelativeToolTip": "App-B-Server\\Program.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T19:03:53.38Z",
               "EditorCaption": ""
             }
           ]
