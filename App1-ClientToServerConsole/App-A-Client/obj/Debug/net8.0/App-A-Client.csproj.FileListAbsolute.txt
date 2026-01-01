@@ -1,0 +1,14 @@
+D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\bin\Debug\net8.0\App-A-Client.exe
+D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\bin\Debug\net8.0\App-A-Client.deps.json
+D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\bin\Debug\net8.0\App-A-Client.runtimeconfig.json
+D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\bin\Debug\net8.0\App-A-Client.dll
+D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\bin\Debug\net8.0\App-A-Client.pdb
+D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\obj\Debug\net8.0\App-A-Client.GeneratedMSBuildEditorConfig.editorconfig
+D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\obj\Debug\net8.0\App-A-Client.AssemblyInfoInputs.cache
+D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\obj\Debug\net8.0\App-A-Client.AssemblyInfo.cs
+D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\obj\Debug\net8.0\App-A-Client.csproj.CoreCompileInputs.cache
+D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\obj\Debug\net8.0\App-A-Client.dll
+D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\obj\Debug\net8.0\refint\App-A-Client.dll
+D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\obj\Debug\net8.0\App-A-Client.pdb
+D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\obj\Debug\net8.0\App-A-Client.genruntimeconfig.cache
+D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\obj\Debug\net8.0\ref\App-A-Client.dll

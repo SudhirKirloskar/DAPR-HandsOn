@@ -1,0 +1,92 @@
+PS D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client> dapr run --app-id appa -- dotnet run --project .\App-A-Client.csproj
+Starting Dapr with id appa. HTTP Port: 53825. gRPC Port: 53826
+Checking if Dapr sidecar is listening on HTTP port 53825
+Flag --components-path has been deprecated, use --resources-path
+time="2026-01-01T15:13:25.3343874+05:30" level=info msg="Starting Dapr Runtime -- version 1.16.5 -- commit f167add0ab641afa210d61771820d0d178bc41ae" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3343874+05:30" level=info msg="Log level set to: info" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3343874+05:30" level=warning msg="mTLS is disabled. Skipping certificate request and tls validation" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.security type=log ver=1.16.5
+time="2026-01-01T15:13:25.3343874+05:30" level=info msg="Enabled features: SchedulerReminders" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3343874+05:30" level=info msg="metric spec: {\"enabled\":true}" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.diagnostics type=log ver=1.16.5
+time="2026-01-01T15:13:25.3394654+05:30" level=info msg="Using default latency distribution buckets: [1 2 3 4 5 6 8 10 13 16 20 25 30 40 50 65 80 100 130 160 200 250 300 400 500 650 800 1000 2000 5000 10000 20000 50000 100000]" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.diagnostics type=log ver=1.16.5
+time="2026-01-01T15:13:25.3400534+05:30" level=warning msg="The default value for 'spec.metric.http.increasedCardinality' will change to 'false' in Dapr 1.15 or later" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.diagnostics type=log ver=1.16.5
+time="2026-01-01T15:13:25.3400534+05:30" level=info msg="standalone mode configured" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3400534+05:30" level=info msg="app id: appa" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3400534+05:30" level=info msg="metrics server started on 0.0.0.0:53827/" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3433791+05:30" level=info msg="Dapr trace sampler initialized: ParentBased{root:AlwaysOnSampler,remoteParentSampled:AlwaysOnSampler,remoteParentNotSampled:AlwaysOffSampler,localParentSampled:AlwaysOnSampler,localParentNotSampled:AlwaysOffSampler}" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3510739+05:30" level=info msg="local service entry announced: appa -> 192.168.29.160:53828" app_id=appa component="nr (mdns/v1)" instance=DESKTOP-4QHQK4F scope=dapr.contrib type=log ver=1.16.5
+time="2026-01-01T15:13:25.3574577+05:30" level=info msg="Initialized name resolution to mdns" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3591977+05:30" level=info msg="Loading components…" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3616703+05:30" level=info msg="Component loaded: pubsub (pubsub.redis/v1)" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.processor type=log ver=1.16.5
+time="2026-01-01T15:13:25.3616703+05:30" level=info msg="Waiting for all outstanding components to be processed…" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3748723+05:30" level=info msg="Using 'statestore' as actor state store" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.processor.state type=log ver=1.16.5
+time="2026-01-01T15:13:25.3748723+05:30" level=info msg="Component loaded: statestore (state.redis/v1)" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.processor type=log ver=1.16.5
+time="2026-01-01T15:13:25.3753964+05:30" level=info msg="All outstanding components processed" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3759191+05:30" level=info msg="Loading endpoints…" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3769558+05:30" level=info msg="Waiting for all outstanding http endpoints to be processed…" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3769558+05:30" level=info msg="All outstanding http endpoints processed" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3769558+05:30" level=info msg="Loading Declarative Subscriptions…" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3779955+05:30" level=warning msg="App channel is not initialized. Did you configure an app-port?" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.channels type=log ver=1.16.5
+time="2026-01-01T15:13:25.3785153+05:30" level=info msg="gRPC server listening on TCP address: :53826" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.grpc.api type=log ver=1.16.5
+time="2026-01-01T15:13:25.3789155+05:30" level=info msg="Enabled gRPC tracing middleware" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.grpc.api type=log ver=1.16.5
+time="2026-01-01T15:13:25.3789155+05:30" level=info msg="Enabled gRPC metrics middleware" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.grpc.api type=log ver=1.16.5
+time="2026-01-01T15:13:25.3794048+05:30" level=info msg="Registering workflow engine for gRPC endpoint: [::]:53826" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.grpc.api type=log ver=1.16.5
+time="2026-01-01T15:13:25.3794048+05:30" level=info msg="API gRPC server is running on port 53826" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3799044+05:30" level=warning msg="The default value for 'spec.metric.http.increasedCardinality' will change to 'false' in Dapr 1.15 or later" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.http type=log ver=1.16.5
+time="2026-01-01T15:13:25.3804041+05:30" level=info msg="Enabled max body size HTTP middleware with size 4194304 bytes" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.http type=log ver=1.16.5
+time="2026-01-01T15:13:25.3804041+05:30" level=info msg="Enabled tracing HTTP middleware" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.http type=log ver=1.16.5
+time="2026-01-01T15:13:25.3809059+05:30" level=info msg="Enabled metrics HTTP middleware" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.http type=log ver=1.16.5
+time="2026-01-01T15:13:25.3814043+05:30" level=info msg="HTTP server listening on TCP address: :53825" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.http type=log ver=1.16.5
+time="2026-01-01T15:13:25.3814043+05:30" level=info msg="HTTP server is running on port 53825" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3819052+05:30" level=info msg="The request body size parameter is: 4194304 bytes" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3824042+05:30" level=info msg="gRPC server listening on TCP address: :53828" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.grpc.internal type=log ver=1.16.5
+time="2026-01-01T15:13:25.3824042+05:30" level=info msg="Enabled gRPC tracing middleware" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.grpc.internal type=log ver=1.16.5
+time="2026-01-01T15:13:25.3829062+05:30" level=info msg="Enabled gRPC metrics middleware" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.grpc.internal type=log ver=1.16.5
+time="2026-01-01T15:13:25.3829062+05:30" level=info msg="Internal gRPC server is running on :53828" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3837536+05:30" level=info msg="Using Scheduler service for reminders." app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.actor.reminders.scheduler type=log ver=1.16.5
+time="2026-01-01T15:13:25.3839052+05:30" level=info msg="dapr initialized. Status: Running. Init Elapsed 43ms" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime type=log ver=1.16.5
+time="2026-01-01T15:13:25.3839052+05:30" level=info msg="Actor runtime started" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.actor type=log ver=1.16.5
+time="2026-01-01T15:13:25.3844051+05:30" level=info msg="worker started with backend dapr.actors/v1" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.wfengine.durabletask.backend type=log ver=1.16.5
+time="2026-01-01T15:13:25.3849048+05:30" level=warning msg="Graceful shutdown timeout is infinite, will wait indefinitely to shutdown" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.actor type=log ver=1.16.5
+time="2026-01-01T15:13:25.3854051+05:30" level=info msg="Workflow engine started" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.wfengine type=log ver=1.16.5
+time="2026-01-01T15:13:25.3859042+05:30" level=info msg="Connected to placement localhost:6050" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.actors.placement.client.connector.static type=log ver=1.16.5
+time="2026-01-01T15:13:25.3919049+05:30" level=info msg="Connected to placement localhost:6050" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.actors.placement.client type=log ver=1.16.5
+time="2026-01-01T15:13:25.3859042+05:30" level=info msg="Reporting actor types: []" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.actors.placement type=log ver=1.16.5
+time="2026-01-01T15:13:25.3934055+05:30" level=info msg="Connected and received scheduler hosts addresses: [localhost:6060]" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.scheduler.watchhosts type=log ver=1.16.5
+time="2026-01-01T15:13:25.3944051+05:30" level=info msg="Scheduler client initialized for address: localhost:6060" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.scheduler.clients type=log ver=1.16.5
+time="2026-01-01T15:13:25.3944051+05:30" level=info msg="Scheduler clients initialized" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.scheduler.clients type=log ver=1.16.5
+time="2026-01-01T15:13:25.3991538+05:30" level=info msg="Scheduler stream connected for [JOB_TARGET_TYPE_JOB]" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.scheduler.cluster type=log ver=1.16.5
+time="2026-01-01T15:13:25.4003584+05:30" level=info msg="Scheduler stream connected for [JOB_TARGET_TYPE_JOB]" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.scheduler.cluster type=log ver=1.16.5
+time="2026-01-01T15:13:25.4008937+05:30" level=info msg="Scheduler stream connected for [JOB_TARGET_TYPE_JOB]" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.scheduler.cluster type=log ver=1.16.5
+time="2026-01-01T15:13:25.4339434+05:30" level=info msg="Placement tables updated, version: 0" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.actors.placement type=log ver=1.16.5
+time="2026-01-01T15:13:25.4339434+05:30" level=info msg="Running actor reminder migration from state store to scheduler" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.actors.reminders.migration type=log ver=1.16.5
+time="2026-01-01T15:13:25.4361352+05:30" level=info msg="Skipping migration, no missing scheduler reminders found" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.actors.reminders.migration type=log ver=1.16.5
+time="2026-01-01T15:13:25.4386627+05:30" level=info msg="Found 0 missing scheduler reminders from state store" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.actors.reminders.migration type=log ver=1.16.5
+time="2026-01-01T15:13:25.4394353+05:30" level=info msg="Migrated 0 reminders from state store to scheduler successfully" app_id=appa instance=DESKTOP-4QHQK4F scope=dapr.runtime.actors.reminders.migration type=log ver=1.16.5
+Checking if Dapr sidecar is listening on GRPC port 53826
+Dapr sidecar is up and running.
+Updating metadata for appPID: 15188
+Updating metadata for app command: dotnet run --project .\App-A-Client.csproj
+You're up and running! Both Dapr and your app logs will appear here.
+
+== APP == Unhandled exception. System.Net.Http.HttpRequestException: No connection could be made because the target machine actively refused it. (localhost:3500)
+== APP ==  ---> System.Net.Sockets.SocketException (10061): No connection could be made because the target machine actively refused it.
+== APP ==    at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+== APP ==    at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+== APP ==    at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+== APP ==    at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+== APP ==    --- End of inner exception stack trace ---
+== APP ==    at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+== APP ==    at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+== APP ==    at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+== APP ==    at System.Net.Http.HttpConnectionPool.AddHttp11ConnectionAsync(QueueItem queueItem)
+== APP ==    at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+== APP ==    at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+== APP ==    at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+== APP ==    at System.Net.Http.HttpClient.GetStringAsyncCore(HttpRequestMessage request, CancellationToken cancellationToken)
+== APP ==    at Program.Main(String[] args) in D:\Sudhir\Projects\DAPR\MyDaprApps\App1-ClientToServerConsole\App-A-Client\Program.cs:line 12
+== APP ==    at Program.<Main>(String[] args)
+The App process exited with error code: exit status 0xe0434352
+
+terminated signal received: shutting down
+Exited Dapr successfully
+Error exiting App: exit status 0xe0434352
