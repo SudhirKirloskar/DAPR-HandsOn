@@ -1,0 +1,7 @@
+# Visual Studio cache
+.vs/
+*.suo
+*.db
+*.user
+bin/
+obj/
