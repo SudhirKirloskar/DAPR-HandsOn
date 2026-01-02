@@ -1,0 +1,6 @@
+@App_C_Subscriber_HostAddress = http://localhost:5253
+
+GET {{App_C_Subscriber_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
