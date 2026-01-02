@@ -1,0 +1,32 @@
+# DAPR Hands-On Repository
+
+This repository contains demo applications and documentation to help you understand and simulate key features of **DAPR (Distributed Application Runtime)** using .NET console apps.
+
+## 📘 Document Guide
+
+1. **Project Plan**
+   - Refer to: `App1-ClientToServerConsole/Docs/DAPR App Dev Plan 1-Jan-2016.docx`
+   - Purpose: High-level overview of the apps, features, and milestone roadmap.
+
+2. **Milestone 1 – Build from Scratch**
+   - Refer to: `App1-ClientToServerConsole/Docs/Milestone 1 – Develop from Scratch - Very Basic client server comm app.docx`
+   - Purpose: Step-by-step instructions to build a basic client-server app using DAPR service invocation.
+
+3. **Milestone 2 – Build from Scratch**
+   - Refer to: `App1-ClientToServerConsole/Docs/Milestone 2 – Develop from Scratch - StateManagement apps.docx`
+   - Purpose: Step-by-step instructions to build state management demo using Redis and DAPR.
+
+4. **Milestone 2 – Demo from GitHub**
+   - Refer to: `App1-ClientToServerConsole/Docs/Milestone 2 – Demo from GitHub - StateManagement apps.docx`
+   - Purpose: Instructions to clone the repo, checkout the milestone tag, and run the demo using batch files.
+
+## 🛠️ How to Get Started
+
+- If you want to **build everything yourself**, follow the “Develop from Scratch” documents.
+- If you want to **quickly run a demo**, follow the “Demo from GitHub” document and checkout the appropriate milestone tag.
+
+## 🎯 Next Steps
+
+We recommend starting with **Milestone 1** to understand basic service invocation, then progressing to **Milestone 2** for state management. Future milestones will cover Pub/Sub, Bindings, Workflows, and more.
+
+Happy learning!
