@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "I5rErdFBEwk=",
+  "dgSpecHash": "w7LemBDN66c=",
   "success": true,
-  "projectFilePath": "D:\\sudhir\\Projects\\dapr\\MyDaprApps\\App1-ClientToServerConsole\\App-B-Server\\App-B-Server.csproj",
+  "projectFilePath": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-B-Server\\App-B-Server.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Sudhi\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.7\\microsoft.aspnetcore.openapi.9.0.7.nupkg.sha512",
     "C:\\Users\\Sudhi\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"

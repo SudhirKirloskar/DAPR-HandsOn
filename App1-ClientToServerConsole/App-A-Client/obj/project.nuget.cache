@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "wWSXn1E0gBc=",
+  "dgSpecHash": "oT7kgSU1ZHM=",
   "success": true,
-  "projectFilePath": "D:\\sudhir\\Projects\\dapr\\MyDaprApps\\App1-ClientToServerConsole\\App-A-Client\\App-A-Client.csproj",
+  "projectFilePath": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-A-Client\\App-A-Client.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }
