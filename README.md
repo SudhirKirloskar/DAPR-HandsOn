@@ -12,13 +12,17 @@ This repository contains demo applications and documentation to help you underst
    - Refer to: `App1-ClientToServerConsole/Docs/Milestone 1 – Develop from Scratch - Very Basic client server comm app.docx`
    - Purpose: Step-by-step instructions to build a basic client-server app using DAPR service invocation.
 
-3. **Milestone 2 – Build from Scratch**
-   - Refer to: `App1-ClientToServerConsole/Docs/Milestone 2 – Develop from Scratch - StateManagement apps.docx`
-   - Purpose: Step-by-step instructions to build state management demo using Redis and DAPR.
+3. **Milestone 2 – State Management**
+   - From Scratch: `App1-ClientToServerConsole/Docs/Milestone 2 – Develop from Scratch - StateManagement apps.docx`
+   - Demo from GitHub: `App1-ClientToServerConsole/Docs/Milestone 2 – Demo from GitHub - StateManagement apps.docx`
+   - Purpose: Demonstrates saving, retrieving, and deleting state using Redis as the Dapr state store.
 
-4. **Milestone 2 – Demo from GitHub**
-   - Refer to: `App1-ClientToServerConsole/Docs/Milestone 2 – Demo from GitHub - StateManagement apps.docx`
-   - Purpose: Instructions to clone the repo, checkout the milestone tag, and run the demo using batch files.
+4. **Milestone 3 – Pub/Sub (Coming Soon)**
+   - Purpose: Demonstrates Dapr’s **Publish/Subscribe** capability for decoupled communication between services.
+   - Planned Apps:
+     - **AppA (Publisher):** Publishes events to a topic.
+     - **AppC (Subscriber):** Consumes events and processes them.
+   - Outcome: Showcases event-driven architecture with Redis Pub/Sub as the broker.
 
 ## 🛠️ How to Get Started
 
@@ -27,6 +31,7 @@ This repository contains demo applications and documentation to help you underst
 
 ## 🎯 Next Steps
 
-We recommend starting with **Milestone 1** to understand basic service invocation, then progressing to **Milestone 2** for state management. Future milestones will cover Pub/Sub, Bindings, Workflows, and more.
+I recommend starting with **Milestone 1** to understand basic service invocation, then progressing to **Milestone 2** for state management.  
+**Milestone 3 (Pub/Sub)** will be the next checkpoint, followed by Bindings, Workflows, Secrets, and Observability.
 
 Happy learning!
