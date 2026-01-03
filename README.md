@@ -29,3 +29,11 @@
   - **AppA (Publisher):** Publishes events to a topic.
   - **AppC (Subscriber):** Consumes events and processes them.
 - **Outcome:** Showcases event-driven architecture with Redis Pub/Sub as the broker.
+
+
+### 5. **Milestone 4 – Schedule binding (Cron) + Redis state**
+- From Scratch: `App4-CronBindingConsole/Docs/Milestone_4_Develop_from_Scratch_Cron_binding_Redis_state.docx`  
+- Demo from GitHub: `App4-CronBindingConsole/Docs/Milestone4_DemoFromGitHub_CronBinding_RedisState.docx`  
+- Learning Summary: `Docs/Milestone_4_Learning_Summary_Cron_binding_Redis_state_Revised.docx`  
+- **Purpose:** Demonstrates Dapr’s input bindings (cron) triggering app logic on a schedule, with persisted state in Redis.
+
