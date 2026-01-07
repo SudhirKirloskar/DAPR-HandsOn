@@ -1,7 +1,9 @@
+<p align="center"><em>🛠️ Learning DAPR through hands-on .NET apps</em></p>
+
 ## 📘 Document Guide
 
 ###   **Note**: 
-- For getting demo ready of any milestone, please refer to the "Git instructions" section in the end.
+- For getting demo ready for any milestone mentioned below, please refer to the "Git instructions" section in the end.
 
 ###  **Project Plan**
 - Refer to: `Docs/DAPR App Dev Plan 1-Jan-2016.docx`  
