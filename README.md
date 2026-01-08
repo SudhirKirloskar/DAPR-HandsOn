@@ -77,6 +77,19 @@
 
 ---
 
+### 6. **Milestone 6 – Secrets**
+- **Docs:**
+    - Develop From Scratch: `App6-Secrets/Docs/Milestone6_Develop_from_Scratch_Secrets.docx`  
+    - See Demo: `App6-Secrets/Docs/Milestone6_DemoFromGitHub_Secrets.docx`  
+    - Learning Summary: `Docs/Milestone_6_Learning_Summary_Secrets.docx`  
+- **Purpose:** Demonstrates secure secret retrieval using Dapr’s Secrets building block.  
+- **Apps:**
+  - **App6 (Secrets Client):** Retrieves a secret (`mysql-password`) from a local file-based secret store.  
+- **Outcome:** Shows how secrets can be securely accessed without hardcoding them in application code.  
+  In real-world scenarios, the local file secret store can be replaced with managed providers like **Azure Key Vault**, **AWS Secrets Manager**, or **HashiCorp Vault** by updating only the Dapr component YAML.
+
+---
+
 #### 📦 Git instructions (for readers)
 
 Use these commands to get a specific milestone and run its demo. Replace placeholders as shown.
@@ -94,5 +107,6 @@ Use these commands to get a specific milestone and run its demo. Replace placeho
         - git checkout milestone-3
       - For Milestone 5 (Workflow): 
         - git checkout milestone-5
-  - Read that Milestone's Docs section metioned above and follow the document described in 'See Demo' point
-
+      - For Milestone 6 (Secrets):
+        - git checkout milestone-6
+  - Read that Milestone's Docs section mentioned above and follow the document described in 'See Demo' point
