@@ -90,6 +90,20 @@
 
 ---
 
+### 7. Milestone 7 – Observability
+- **Docs:**
+    - Develop From Scratch: `App1-ClientToServerConsole/Docs/Milestone7_Develop_from_Scratch_Observability.docx`
+    - See Demo: `App1-ClientToServerConsole/Docs/Milestone7_DemoFromGitHub_Observability.docx`
+    - Learning Summary: `Docs/Milestone_7_Learning_Summary_Observability.docx`
+- **Purpose:** Demonstrates Dapr’s observability features using Zipkin
+- **Apps:**
+  - **AppA (Client):** Initiates service calls
+  - **AppB (Server):** Receives calls and emits traces
+- **Outcome:** Shows how Dapr automatically emits traces and logs without modifying app code
+
+---
+
+
 #### 📦 Git instructions (for readers)
 
 Use these commands to get a specific milestone and run its demo. Replace placeholders as shown.
