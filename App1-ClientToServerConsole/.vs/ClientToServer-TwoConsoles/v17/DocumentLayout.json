@@ -5,10 +5,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{084A6317-85CE-1A59-14A6-AE0AA880FF50}|App-B-Server\\App-B-Server.csproj|d:\\sudhir\\projects\\dapr\\mydaprapps\\app1-clienttoserverconsole\\app-b-server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{084A6317-85CE-1A59-14A6-AE0AA880FF50}|App-B-Server\\App-B-Server.csproj|solutionrelative:app-b-server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DCE130E9-2BDE-4969-866A-C87C891120DD}|App-A-Client\\App-A-Client.csproj|d:\\sudhir\\projects\\dapr\\mydaprapps\\app1-clienttoserverconsole\\app-a-client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DCE130E9-2BDE-4969-866A-C87C891120DD}|App-A-Client\\App-A-Client.csproj|solutionrelative:app-a-client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,21 +14,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-A-Client\\Program.cs",
-              "RelativeDocumentMoniker": "App-A-Client\\Program.cs",
-              "ToolTip": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-A-Client\\Program.cs",
-              "RelativeToolTip": "App-A-Client\\Program.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-01T19:16:13.234Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -41,9 +24,9 @@
               "RelativeDocumentMoniker": "App-B-Server\\Program.cs",
               "ToolTip": "D:\\Sudhir\\Projects\\DAPR\\MyDaprApps\\App1-ClientToServerConsole\\App-B-Server\\Program.cs",
               "RelativeToolTip": "App-B-Server\\Program.cs",
-              "ViewState": "AgIAADwAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-01T19:03:53.38Z",
+              "WhenOpened": "2026-01-20T06:26:56.821Z",
               "EditorCaption": ""
             }
           ]
